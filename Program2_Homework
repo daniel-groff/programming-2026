@@ -1,9 +1,9 @@
 program tables
 implicit none
-integer :: target
+integer :: target  
 
 do
-    print *, "Enter a target between 1 and 25 (0 to quit):"
+    print *, "Enter a target between 1 and 25. If you want to quit enter 0:"
     read *, target
 
     if (target == 0) then
@@ -11,12 +11,13 @@ do
     else if (target >= 1 .and. target <= 25) then
         call find_pairs(target)
     else
-        print *, "Invalid value! Try again please :)"
+        print *, "NOOOOOOOOOOOO! Try again please :)"
     end if
 
 end do
 
 contains
+
 subroutine find_pairs(target)
     implicit none
     integer, intent(in) :: target
@@ -44,11 +45,11 @@ subroutine find_pairs(target)
 end subroutine find_pairs
 
 
-integer function multiply(a, b) result(value)
+integer function multiply(a, b)
     implicit none
     integer, intent(in) :: a, b
 
-    value = a * b
+    multiply = a * b
 
 end function multiply
 
