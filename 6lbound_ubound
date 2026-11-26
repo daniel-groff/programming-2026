@@ -1,0 +1,8 @@
+! check array index () bounds and upper bound of array****
+program array_bounds
+    implicit none
+    integer, dimension(-2:2) :: offset  !offset, why whis ?!check index bounds. The array has 5 elements, but the index starts at -2 and ends at 2
+    print*, lbound(offset,1) !-2
+    print*, ubound(offset,1)   !the argument choose the second element of the array
+    print*, size(offset)   !the argument choose the fifth element of the array
+end program array_bounds
