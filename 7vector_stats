@@ -1,0 +1,34 @@
+program vector_stats
+    implicit none
+    real, dimension(:), allocatable :: v
+    integer :: n,i 
+    do
+        print*, "how many readings? (1 to 20):"   !note difference btn minimum and maximum loc ( location)  DIFFERENCE BTN VALUE AND LOcATION!!!!!
+        read*, n
+        if (n>=1 .and. n<=20) exit
+        print*, "invalid number. CHoose a length from 1 to 20"
+    end do
+
+    allocate(v(n))  !????
+
+    do i=1, ubound(v,1)
+        print*, "reading", i
+        read*, v(i)     
+    end do
+
+    print*, "minimum:", minval(v)
+    print*, "maximum:", maxval(v)
+    print*, "mean:", mean_of(v)
+    print*, "first maximum at position:", maxloc(v, dim=1)
+
+    deallocate(v)
+
+contains
+
+    real function mean_of(x) result(average)
+        implicit none
+        real, dimension(:), intent(in) :: x
+        average= sum(x)/size(x)
+    end function mean_of
+
+end program vector_stats
