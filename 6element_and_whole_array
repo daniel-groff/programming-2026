@@ -1,0 +1,11 @@
+program element_and_whole_array
+    implicit none
+    real, dimension(4) :: readings   !why dimension =4 --lengh array.
+    readings=[8.0, 11.0, 9.0, 12.0]
+    readings(2) = 10.0    !the argument choose the second element of the array
+    print*, readings   !the argument choose the second element of the array
+    readings= 0.0
+    print*, readings        
+              !print the whole array
+
+end program element_and_whole_array
