@@ -1,0 +1,12 @@
+!diagonal matrix is matrix wich all elements = 0 except for its Diagonal elements
+program diagonal_demo
+    implicit none
+    integer, dimension(3) :: v
+    integer, dimension(3,3) :: a
+    integer :: i
+    v=[4,-2,7]
+    a=0 !entries outside the diagonal stay at 0
+    
+    do i=1, ubound(v,1)
+        a(i,i)=v(i) !assigning the diagonal elements of the matrix a to the values in vector v
+    end do  
