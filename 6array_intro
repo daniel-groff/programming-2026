@@ -1,0 +1,6 @@
+program four_readings
+    implicit none
+    real, dimension(4) :: readings
+    readings=[8.0, 11.0, 9.0, 12.0]
+    print*, readings(2)    !the argument choose the second element of the array
+end program four_readings
