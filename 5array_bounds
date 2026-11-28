@@ -1,0 +1,9 @@
+program array_bounds
+
+    implicit none
+    real, dimension(-2:2) :: offset
+    print*, lbound(offset,1)
+    print*, ubound(offset,1)
+    print*, size(offset)
+
+end program array_bounds
